@@ -25,3 +25,93 @@ nav a:hover {
     background-color: rgb(17, 100, 173);
     color: rgb(169, 213, 243);
 }
+#btable {
+    border: 2px solid aliceblue;
+    border-collapse: collapse;
+}
+#btable th, #btable tbody th {
+    padding: 5px 5px 5px;
+    background-color: rgb(95, 140, 236);
+    color: rgb(169, 213, 243);
+    border-bottom: 2px;
+}
+#bcontainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.card {
+    border: thick solid aliceblue;
+    border-radius: 10px;
+    width: 250px;
+}
+.card img {
+    width: 100%;
+}
+.card h3 {
+    text-align: center;
+}
+.links {
+    color: rgb(255, 252, 101);
+    background-color: rgb(57, 175, 253);
+    padding: 15px;
+    border-radius: 10px;
+}
+header {
+    background-color: rgb(255, 231, 96);
+    color: rgb(83, 69, 143);
+    padding: 10px;
+    border-radius: 20px;
+}
+fieldset {
+    background-color: rgb(255, 231, 96);
+    color: rgb(83, 69, 143);
+    border: 5px solid;
+    box-shadow: 3px 3px 3px rgb(26, 33, 128);
+    border-radius: 15px;
+}
+.formbreak, .checkbreak{
+    margin: 10px 0;
+    display: flex;
+    gap: 15px;
+}
+.formbreak label {
+    width: 150px;
+    text-align: right;
+}
+.spacer {
+    width: 150px;
+    text-align: right;
+}
+.sources {
+    display: flex;
+    flex-direction: column;
+}
+.sources a {
+    color: rgb(255, 252, 101);
+}
+@media ONLY screen AND (max-width: 500px) {
+    .formbreak, .checkbreak {
+        flex-direction: column;
+    }
+    .formbreak label {
+        text-align: left;
+    }
+    .parent {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+    main {
+        width: 100%;
+    }
+    .card {
+        width: 90%;
+    }
+    nav {
+        flex-direction: column;
+    }
+    nav a {
+        border-bottom: 10px solid rgb(169, 213, 243);
+        padding: 15px 10px;
+    }
+}

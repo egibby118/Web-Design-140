@@ -8,15 +8,52 @@
 </head>
 <body>
     <header>
-        <h1>Donate for the Birds</h1>
+        <h1>Bird Questionaire</h1>
     </header>
     <nav>
-        <a href="#">Home</a>
+        <a href="home.html">Home</a>
         <a href="#">About</a>
         <a href="#">Contact</a>
     </nav>
     <main>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Harum ab, reprehenderit, inventore excepturi beatae porro aut ducimus nostrum dolorum illum nesciunt quae non, modi maiores totam odio corporis iure doloremque.</p>
+        <h2>Questionaire</h2>
+        <form action="formprocessing.html" method="post" id="myform">
+            <fieldset>
+                <legend>Your feedback is appreciated!</legend>
+                <div class="formbreak">
+                    <label for="person">Name</label>
+                    <input id="person" type="text" name="personname" placeholder="Your Name">
+                </div>
+                <div class="formbreak">
+                    <label for="howwell">How much do you know birds?</label>
+                    <select name="howwell" id="statename">
+                        <option value="blank">-------</option>
+                        <option value="IL">Not a lot</option>
+                        <option value="HI">I know a few things</option>
+                        <option value="WV">I'm a bird enthusiast!</option>
+                    </select>
+                </div>
+                <div class="checkbreak">
+                    <div class="spacer">Do you live in Hawaii?</div>
+                    <label for="radios"><input id="radioname" type="radio" name="gender">Yes</label>
+                    <label for="radios"><input id="radioname" type="radio" name="gender">No</label>
+                </div>
+                <div class="checkbreak">
+                    <div class="spacer">How much have you learned about birds and bird conservation?</div>
+                    <label for="checks"><input id="checkname" type="checkbox" name="checkboxes">Not a lot</label>
+                    <label for="checks"><input id="checkname" type="checkbox" name="checkboxes">A lerned a few things</label>
+                    <label for="checks"><input id="checkname" type="checkbox" name="checkboxes">I learned a lot</label>
+                </div>
+                <div class="formbreak">
+                    <label for="areaname">Are there any additional comments you would like to share?</label>
+                    <textarea name="areaname" id="areaname"></textarea>
+                </div>
+                <div class="formbreak">
+                    <div class="spacer"></div>
+                    <input type="submit">
+                </div>
+            </fieldset>
+        </form>
     </main>
     <footer>
         <p>&copy;2026 Emma Gibson</p>
